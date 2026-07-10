@@ -1,4 +1,4 @@
-# EVENTLY
+# MyPlan
 
   - <b>Share</b> the events😀
   - <b>Attend</b> the events🤓
@@ -8,7 +8,7 @@
 
 ## Aim
 
-A fantastic app which makes <b>organizing</b> and <b>attending</b> different events easy!!
+A fantastic app which makes <b>organizing</b> and <b>attending</b> different plan management easy!!
 We aim to bring comfort at fingertips of our customers.
 Promoting an event and to reach out to everyone especially in time of crisis is not an easy task, but this application makes it easy for organizers & for attendees as well, as they can easily have information regarding any event that's going to be held.
 
@@ -48,9 +48,4 @@ If you login as an <b>organizer</b>:
     
   - Ready to go !!!
   
-  ## APK Link
-    
-   - [Download APK 📥](https://github.com/HAC-2020/PANDAVAS/blob/master/app-release.apk)
    
- ## Implemetation Video
-   - [Video ⏺️](https://youtu.be/7qsDQ4jkWsE)
